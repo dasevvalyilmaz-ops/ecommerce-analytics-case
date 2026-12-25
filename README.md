@@ -4,8 +4,6 @@ End-to-end analysis of an anonymised e-commerce dataset: sales and customer beha
 
 **Tools:** Python (pandas, NumPy, SciPy, statsmodels), SQL (BigQuery), Looker Studio
 
-![Category Sales Dashboard](images/category_dashboard.png)
-
 ---
 
 ## Key findings
@@ -15,6 +13,8 @@ End-to-end analysis of an anonymised e-commerce dataset: sales and customer beha
 - **Anne Bebek Çocuk** (mother & baby) is the volume category: most orders and customers, but a low basket (130 TL). Bundles and cross-selling could turn volume into revenue.
 - 98.4% of customers buy from a single category, so cross-category recommendations are an unused opportunity.
 - In the last two months, 56.5% of active customers were new, while 1,349 customers stopped buying: **strong acquisition but weak retention**.
+
+<img src="images/category_dashboard.png" alt="Category Sales Dashboard" width="750">
 
 **App onboarding funnel**
 - 42% of sessions start on the onboarding screen, but only about 1 in 5 of them reach the home page.
@@ -26,7 +26,7 @@ End-to-end analysis of an anonymised e-commerce dataset: sales and customer beha
 - A discounts and changes prices more often than any other merchant, but **not more on competitive products**. With a discount, A wins on price in 54% of competitive offers vs 19% without.
 - 14% of competitive offers are within 5% of the cheapest price, so small, targeted price cuts could win them.
 
-![Market Analysis Dashboard – Merchant A](images/market_dashboard.png)
+<img src="images/market_dashboard.png" alt="Market Analysis Dashboard – Merchant A" width="750">
 
 **A/B test design**
 - Proposed test: a "Skip / Start shopping" button on the onboarding screen.
