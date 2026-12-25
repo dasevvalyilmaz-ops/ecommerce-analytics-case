@@ -4,6 +4,8 @@ End-to-end analysis of an anonymised e-commerce dataset: sales and customer beha
 
 **Tools:** Python (pandas, NumPy, SciPy, statsmodels), SQL (BigQuery), Looker Studio
 
+![Category Sales Dashboard](images/category_dashboard.png)
+
 ---
 
 ## Key findings
@@ -23,6 +25,8 @@ End-to-end analysis of an anonymised e-commerce dataset: sales and customer beha
 - When a competitor is present, A is the cheapest in only 21% of offers (median price gap +8.5%).
 - A discounts and changes prices more often than any other merchant, but **not more on competitive products**. With a discount, A wins on price in 54% of competitive offers vs 19% without.
 - 14% of competitive offers are within 5% of the cheapest price, so small, targeted price cuts could win them.
+
+![Market Analysis Dashboard – Merchant A](images/market_dashboard.png)
 
 **A/B test design**
 - Proposed test: a "Skip / Start shopping" button on the onboarding screen.
